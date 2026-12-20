@@ -4,6 +4,21 @@
 
 A Markdown reader for macOS. Files open rendered, like a PDF. Double-click a block to edit its raw Markdown in place (Obsidian-style live preview). Click away to render it again.
 
+![MD Companion showing a rendered Markdown document with the formatting bar](docs/screenshots/reader-light.png)
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Editing a table in place](docs/screenshots/edit-in-place.png) | ![Dark mode with the lavender accent](docs/screenshots/reader-dark.png) |
+| **Edit in place**: double-click a block to edit its raw Markdown. Clicking into a table adds a Table tab to the ribbon. | **Dark mode** follows the system setting. |
+| ![Whole file as raw Markdown with line numbers](docs/screenshots/source-mode.png) | ![Accent colour picker](docs/screenshots/accent-colours.png) |
+| **Source mode** (⌘E) shows the whole file as raw Markdown with line numbers. | **Six pastel accent colours** for callouts, checkboxes and highlights. |
+| ![Insert-table size picker](docs/screenshots/insert-table.png) | |
+| **Insert a table** by picking its size from a grid. | |
+
+The document in these screenshots is [`docs/Showcase.md`](docs/Showcase.md). Open it in the app to try these features yourself.
+
 ## Build
 
 You need Apple's Command Line Tools. If `swiftc` isn't installed, run `xcode-select --install` first. You don't need the full Xcode.
