@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="blue">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' mdreader:; style-src 'self' mdreader: 'unsafe-inline'; img-src mdreader: https: http: data:; media-src mdreader: https:; font-src mdreader: data:; connect-src mdreader: https: http:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="mdreader://f/__untitled__/">
+<title>MD Companion</title>
+<link rel="stylesheet" href="mdreader://app/style.css">
+</head>
+<body class="ribbon-on">
+<div id="ribbon" role="toolbar" aria-label="Formatting"></div>
+<div id="findbar" hidden>
+  <input id="findinput" type="search" placeholder="Find" spellcheck="false" autocomplete="off">
+  <span id="findstatus"></span>
+</div>
+<main id="doc" aria-label="Document"></main>
+<script src="mdreader://app/marked.js"></script>
+<script src="mdreader://app/icons.js"></script>
+<script src="mdreader://app/format.js"></script>
+<script src="mdreader://app/toolbar.js"></script>
+<script src="mdreader://app/export-docx.js"></script>
+<script src="mdreader://app/app.js"></script>
+</body>
+</html>
